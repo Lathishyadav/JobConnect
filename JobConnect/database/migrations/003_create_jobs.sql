@@ -1,0 +1,20 @@
+CREATE TABLE jobs (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  recruiter_id UUID REFERENCES users(id) ON DELETE CASCADE,
+  external_id TEXT,
+  source VARCHAR(40) NOT NULL DEFAULT 'internal',
+  title VARCHAR(200) NOT NULL,
+  company_name VARCHAR(180),
+  location VARCHAR(180),
+  description TEXT,
+  employment_type VARCHAR(50),
+  salary_min NUMERIC(12,2),
+  salary_max NUMERIC(12,2),
+  currency VARCHAR(10),
+  apply_url TEXT,
+  posted_at TIMESTAMPTZ,
+  expires_at TIMESTAMPTZ,
+  created_at TIMESTAMPTZ DEFAULT NOW(),
+  updated_at TIMESTAMPTZ DEFAULT NOW(),
+  UNIQUE(source, external_id)
+);

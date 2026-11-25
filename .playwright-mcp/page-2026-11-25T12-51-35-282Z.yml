@@ -1,0 +1,34 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - link "JobConnect" [ref=e5] [cursor=pointer]:
+      - /url: /
+    - navigation [ref=e6]:
+      - link "Find jobs" [ref=e7] [cursor=pointer]:
+        - /url: /jobs
+      - link "Companies" [ref=e8] [cursor=pointer]:
+        - /url: /jobs
+      - link "Login" [ref=e9] [cursor=pointer]:
+        - /url: /login
+      - link "Register" [ref=e10] [cursor=pointer]:
+        - /url: /register
+      - button "Toggle theme" [ref=e11] [cursor=pointer]: ☾
+  - main [ref=e12]:
+    - heading "Explore jobs" [level=1] [ref=e13]
+    - generic [ref=e14]:
+      - textbox "Job title or keyword" [ref=e15]
+      - textbox "City or location" [ref=e16]
+      - generic [ref=e17]:
+        - generic [ref=e18]: Job type
+        - combobox "Job type" [ref=e19]:
+          - option "All job types" [selected]
+          - option "Full-time"
+          - option "Part-time"
+          - option "Contract"
+          - option "Internship"
+      - generic [ref=e20]:
+        - generic [ref=e21]: Sort by
+        - combobox "Sort by" [ref=e22]:
+          - option "Newest first" [selected]
+          - option "Oldest first"
+      - button "Search" [ref=e23] [cursor=pointer]
+    - paragraph [ref=e24]: Searching jobs…
